@@ -31,15 +31,16 @@
 # print(10000**1000)
 
 # print(37%5)
-
+# niche bodmas ke leverls hai sable upar bracket hai second exponent , third pr *,/,//,% hai ye sab same level pr hai 
 """
 () — Brackets
 ** — Exponent (right to left: 2**2**3 = 2**(2**3))
 * / // % — Multiplication, Division, Floor Division, Modulus
 + - — Addition, Subtraction
 """
-# print(10 / 2 * 5)
-# print(10 * 2 / 5)
+# print(10 / 2 * 5)   #python mein left to right padhte hai matalab yaha pehle division fir multiplication hoga - (5 * 5)
+# print(10 * 2 / 5) # yaha phele multiplicaiton hoga fir divisin hoga - (20 / 5 ) hoga , python mein left to right padhte hai bodmas nai chalta upar jo likha hai wo bodmas ke leverls hai sirf usme multiplication , division , floor division , modular same lever pr hai 
+
 
 
 
