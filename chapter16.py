@@ -11,14 +11,14 @@
 
 # a = "10"
 # b = 5 
-# print(a + b)
+# print(a + b)  #this will give type error since your adding string and int which is wrong
 
-# num = int("hello")
+# num = int("hello")  # this will give valueerror since hello string literal value cant be converted to int 
 
 
 # a = int(input("please tell your 1st number:-  "))
 # b = int(input("please tell your 2nd number:-  "))
-
+#try block mein agr error aya toh try usko catch krleta hai aur except ko dedeta hai 
 # try:
 #     print(a/b)
 # except Exception as err:
